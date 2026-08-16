@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Geometria 3D</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.185.1/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <main
+    class="app"
+    id="app"
+  >
+
+    <aside class="sidebar">
+
+      <div class="brand">
+
+        <div class="logo">
+          ◇
+        </div>
+
+        <div>
+          <h1>Geometria 3D</h1>
+          <p>Explore as formas!</p>
+        </div>
+
+      </div>
+
+      <div
+        class="solid-list"
+        id="solidList"
+      ></div>
+
+    </aside>
+
+
+    <section class="workspace">
+
+      <header class="toolbar">
+
+        <div class="toolbar-left">
+
+          <button
+            id="monoBtn"
+            class="btn selected"
+          >
+            ● Cor única
+          </button>
+
+          <button
+            id="facesBtn"
+            class="btn"
+          >
+            <span class="color face-color"></span>
+            Faces
+          </button>
+
+          <button
+            id="edgesBtn"
+            class="btn"
+          >
+            <span class="color edge-color"></span>
+            Arestas
+          </button>
+
+          <button
+            id="verticesBtn"
+            class="btn"
+          >
+            <span class="color vertex-color"></span>
+            Vértices
+          </button>
+
+        </div>
+
+
+        <div class="toolbar-right">
+
+          <button
+            id="unfoldBtn"
+            class="btn primary"
+          >
+            ↔ Planificar
+          </button>
+
+          <button
+            id="resetBtn"
+            class="icon-btn"
+            title="Posição inicial"
+          >
+            ↺
+          </button>
+
+          <button
+            id="fullscreenBtn"
+            class="icon-btn"
+            title="Tela cheia"
+          >
+            ⛶
+          </button>
+
+        </div>
+
+      </header>
+
+
+      <div class="viewer">
+
+        <div class="title-area">
+
+          <small>
+            EXPLORANDO
+          </small>
+
+          <h2 id="solidTitle">
+            Cubo
+          </h2>
+
+        </div>
+
+
+        <canvas
+          id="sceneCanvas"
+        ></canvas>
+
+
+        <div
+          class="mouse-hint"
+          id="mouseHint"
+        >
+          🖱 Arraste para girar
+        </div>
+
+
+        <div
+          class="status"
+          id="status"
+        >
+          Forma montada
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <script
+    type="module"
+    src="script.js"
+  ></script>
+
+</body>
+</html>
